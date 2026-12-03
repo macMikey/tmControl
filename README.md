@@ -8,6 +8,9 @@ It is an interface design and theming tool for [LiveCode](https://www.livecode.c
 
 ## Version History
 
+### 2.3.1 26.12.03
+in ios_7 behaviors, `getProp tmStepIncrement` returned `myStartValue()` instead of `myStepIncrement()`
+
 ### 2.3.0 2022.01.26
 
 * Improve blocking and snapping to keep the palette on a screen, support multiple screens.
